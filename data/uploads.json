@@ -1,4 +1,21 @@
 {
+ "20261201": {
+  "下": {
+   "video_id": "w_ec6xhTWiM",
+   "published_vancouver": "2026-12-01 08:30",
+   "first_seen_vancouver": "2026-12-02 06:42"
+  },
+  "中": {
+   "video_id": "bi8yDRiRf3s",
+   "published_vancouver": "2026-12-01 08:00",
+   "first_seen_vancouver": "2026-12-02 06:42"
+  },
+  "上": {
+   "video_id": "p6kP5uxHVKo",
+   "published_vancouver": "2026-12-01 07:30",
+   "first_seen_vancouver": "2026-12-02 06:42"
+  }
+ },
  "20261130": {
   "下": {
    "video_id": "RYSOxZhGj-o",
