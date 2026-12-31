@@ -1,9 +1,36 @@
 {
+ "20261231": {
+  "下": {
+   "video_id": "Ba-Xph7i2u4",
+   "published_vancouver": "2026-12-31 08:30",
+   "first_seen_vancouver": "2026-12-31 14:46"
+  },
+  "中": {
+   "video_id": "f9bNcPl-o1Q",
+   "published_vancouver": "2026-12-31 08:00",
+   "first_seen_vancouver": "2026-12-31 14:46"
+  },
+  "上": {
+   "video_id": "Z7voYk8gkGE",
+   "published_vancouver": "2026-12-31 07:30",
+   "first_seen_vancouver": "2026-12-31 14:46"
+  }
+ },
  "20261230": {
   "下": {
    "video_id": "ZDub2DQfGUQ",
    "published_vancouver": "2026-12-30 08:30",
    "first_seen_vancouver": "2026-12-30 14:55"
+  },
+  "中": {
+   "video_id": "rtpnkphVsMM",
+   "published_vancouver": "2026-12-30 22:52",
+   "first_seen_vancouver": "2026-12-31 14:46"
+  },
+  "上": {
+   "video_id": "qkQcXr7WRJY",
+   "published_vancouver": "2026-12-30 22:52",
+   "first_seen_vancouver": "2026-12-31 14:46"
   }
  },
  "20261229": {
